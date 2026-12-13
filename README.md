@@ -13,7 +13,7 @@ ShopEase is a responsive e-commerce storefront built with React. It uses the Fak
 
 
 ### Shopping cart
-![Uploading Screenshot 2026-12-13 175932.png…]()
+<img width="1885" height="935" alt="Screenshot 2026-12-13 175932" src="https://github.com/user-attachments/assets/6fd7bbc0-905e-4204-b101-d9ab3c573205" />
 
 
 ### Wishlist
