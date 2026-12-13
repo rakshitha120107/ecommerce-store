@@ -1,3 +1,4 @@
+
 # ShopEase – E-Commerce Storefront
 
 ShopEase is a responsive e-commerce storefront built with React. It uses the Fake Store API to display products and provides a simple shopping experience with product details, search, category filtering, sorting, cart management, and a wishlist.
@@ -5,16 +6,19 @@ ShopEase is a responsive e-commerce storefront built with React. It uses the Fak
 ## Screenshots
 
 ### Home page
-c:\Users\Rakshitha\Pictures\Screenshots\Screenshot 2026-12-13 174901.png
+<img width="1881" height="880" alt="Screenshot 2026-12-13 174901" src="https://github.com/user-attachments/assets/96ff5d3f-dbbd-4343-8b49-825fb9e74619" />
 
 ### Product listing, search, filters, and sorting
-c:\Users\Rakshitha\Pictures\Screenshots\Screenshot 2026-12-13 175849.png
+<img width="1876" height="1026" alt="Screenshot 2026-12-13 175849" src="https://github.com/user-attachments/assets/c111a5ac-8514-4fcb-bf90-ffd185efa026" />
+
 
 ### Shopping cart
-c:\Users\Rakshitha\Pictures\Screenshots\Screenshot 2026-12-13 175913.png
+![Uploading Screenshot 2026-12-13 175932.png…]()
+
 
 ### Wishlist
-c:\Users\Rakshitha\Pictures\Screenshots\Screenshot 2026-12-13 175932.png
+<img width="1888" height="985" alt="Screenshot 2026-12-13 175913" src="https://github.com/user-attachments/assets/e4bba727-ac8e-4e90-b53e-7b6254566928" />
+
 
 ## Features
 
